@@ -2,8 +2,6 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=300&section=header&text=LEY%20ROY&fontSize=80&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Backend%20Engineer%20%7C%20API%20Architect%20%7C%20System%20Designer&descSize=23&descAlignY=55" width="100%" alt="Ley Roy profile banner"/>
 </p>
 
-<!-- Animated Typing -->
-
 <p align="center">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=3000&pause=1000&color=667EEA&center=true&vCenter=true&repeat=true&width=850&height=100&lines=%F0%9F%9A%80+Building+Scalable+Backend+Systems;%F0%9F%94%90+Designing+Secure+APIs+%26+Data+Architectures;%F0%9F%8C%8D+Engineering+Production-Ready+Applications;%F0%9F%92%BC+Backend+Engineer+%40+UrbanDrop;%E2%9C%A8+Building+Eduverse+Suite" alt="Animated introduction"/>
 </p>
