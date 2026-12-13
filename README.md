@@ -6,8 +6,6 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=3000&pause=1000&color=667EEA&center=true&vCenter=true&repeat=true&width=850&height=100&lines=%F0%9F%9A%80+Building+Scalable+Backend+Systems;%F0%9F%94%90+Designing+Secure+APIs+%26+Data+Architectures;%F0%9F%8C%8D+Engineering+Production-Ready+Applications;%F0%9F%92%BC+Backend+Engineer+%40+UrbanDrop;%E2%9C%A8+Building+Eduverse+Suite" alt="Animated introduction"/>
 </p>
 
-<!-- Social Links -->
-
 <p align="center">
 <a href="https://ley-roy.vercel.app/"><img src="https://img.shields.io/badge/🌐_Portfolio-667eea?style=for-the-badge&logoColor=white" alt="Portfolio"/></a>
 <a href="https://linkedin.com/in/leyroy"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
