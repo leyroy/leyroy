@@ -13,8 +13,6 @@
 <a href="https://github.com/leyroy"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
 
-<!-- Status Badges -->
-
 <p align="center">
 <img src="https://img.shields.io/badge/Location-Kumasi,_Ghana-00D9FF?style=for-the-badge" alt="Location"/>
 <img src="https://img.shields.io/badge/Status-Open_to_Opportunities-00FF88?style=for-the-badge" alt="Professional status"/>
