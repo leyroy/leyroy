@@ -1,13 +1,13 @@
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=280&section=header&text=LEY%20ROY&fontSize=76&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Software%20Engineer%20%7C%20Founder%20of%20Eduverse%20%7C%20Backend%20%26%20Security&descSize=22&descAlignY=55" width="100%" alt="Ley Roy profile banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=300&section=header&text=LEY%20ROY&fontSize=80&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Backend%20Engineer%20%7C%20API%20Architect%20%7C%20System%20Designer&descSize=23&descAlignY=55" width="100%" alt="Ley Roy profile banner"/>
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=667EEA&center=true&vCenter=true&repeat=true&width=900&height=60&lines=Building+secure%2C+scalable+backend+systems;Founder+of+Eduverse%3A+school+software+for+Ghana+%26+West+Africa;Backend+Developer+at+UrbanDrop;Authentication%2C+access+control+%26+payment+integrity;Mentoring+developers+in+React%2C+JavaScript+%26+Node.js" alt="Animated introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=3000&pause=1000&color=667EEA&center=true&vCenter=true&repeat=true&width=850&height=100&lines=%F0%9F%9A%80+Building+Scalable+Backend+Systems;%F0%9F%94%90+Designing+Secure+APIs+%26+Data+Architectures;%F0%9F%8C%8D+Engineering+Production-Ready+Applications;%F0%9F%92%BC+Backend+Engineer+%40+UrbanDrop;%E2%9C%A8+Building+Eduverse+Suite" alt="Animated introduction"/>
 </p>
 
 <p align="center">
-<a href="https://ley-roy.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-667eea?style=for-the-badge&logoColor=white" alt="Portfolio"/></a>
+<a href="https://ley-roy.vercel.app/"><img src="https://img.shields.io/badge/🌐_Portfolio-667eea?style=for-the-badge&logoColor=white" alt="Portfolio"/></a>
 <a href="https://linkedin.com/in/leyroy"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:atiwensolomon@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://github.com/leyroy"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
@@ -19,137 +19,491 @@
 <img src="https://img.shields.io/badge/Degree-BSc_Computer_Science-FFD700?style=for-the-badge" alt="Education"/>
 </p>
 
----
+<br/>
 
-## About
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="Animated divider"/>
 
-I'm a software engineer based in Kumasi, Ghana, with a BSc in Computer Science and a B.Ed. ITE, both from AAMUSTED. My work sits where backend engineering, security and education technology meet.
+<br/>
 
-- **By day**, I'm a backend developer at **UrbanDrop**, a UK-based delivery startup. My focus there is authentication, authorization, user management, and making sure payments and data stay consistent and traceable.
-- **On my own**, I'm the founder of **Eduverse**, a multi-tenant school management platform built for schools in Ghana and West Africa.
-- **On the side**, I mentor and tutor developers in JavaScript, React, Node.js and Python.
-- **Right now**, Python is my strongest language for AI implementation work, and I use AI tools throughout my development workflow.
-
----
-
-## What I'm Working On
-
-| Project | Current focus |
-|---|---|
-| **Eduverse Suite** | Module-based subscription plans and billing, dynamic roles and permissions, platform administration tooling, and school workspaces. Next up: an AI-powered learning suite. |
-| **UrbanDrop** | Upgrading the backend to a v2 architecture, connecting the merchant portal, and extending notifications, email and security. |
-| **Pharmaceutical ERP** | Procurement workflows, multi-level approvals, vendor quotations, compliance and audit trails. |
-
----
-
-## Skills & Tools
-
-| Area | Stack |
-|---|---|
-| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js,py,cs,cpp,kotlin&theme=dark" alt="TypeScript, JavaScript, Python, C#, C++, Kotlin"/><br/>SQL |
-| **Backend & APIs** | <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,dotnet,fastapi,django&theme=dark" alt="Node.js, Express, NestJS, .NET, FastAPI, Django"/><br/>REST API design · JWT · NextAuth |
-| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,prisma,firebase&theme=dark" alt="PostgreSQL, Prisma, Firebase"/><br/>Knex · schema design · migrations |
-| **Frontend & Mobile** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,electron&theme=dark" alt="React, Next.js, Tailwind, Electron"/><br/>React Native · shadcn/ui |
-| **DevOps & Tooling** | <img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,vercel,vscode&theme=dark" alt="Docker, Git, GitHub, GitHub Actions, Vercel, VS Code"/><br/>CI/CD pipelines · AI-assisted development |
-| **Security** | Authentication and authorization · RBAC · bcrypt password hashing · breached-password checks · account lockout and CAPTCHA · TOTP / 2FA · Trivy and Bearer scanning in CI |
-| **Integrations** | Paystack · Stripe · SendGrid · Resend · Maileroo SMTP · push notifications |
-| **Architecture** | System design · multi-tenant SaaS · role and permission models · notification systems and queues · audit and activity logging |
-| **AI** | Python-based AI implementation · LLM-powered features (interview generation, evaluation and feedback) |
-| **Teaching** | React · JavaScript · Node.js · Python · code reviews and project guidance |
-
----
-
-## Featured Project
-
-### Eduverse Suite
-
-**School management and digital education platform for Ghana and West Africa. Founder and lead engineer. Four schools onboarded so far.**
-
-Eduverse aims to bring everything a school does into one system: records, people, money and learning, from nursery through to university.
-
-- Multi-tenant architecture, so every school has its own workspace and data
-- Student and staff management, with a bulk import wizard for existing records
-- Attendance, timetables, assessments and reporting
-- Fee collection and flexible collections, plus HR and payroll
-- Dynamic roles and permissions (RBAC) scoped to the platform, the school, teachers, students and parents
-- Module-based subscription plans, so schools only pay for what they use
-- Activity logs and audit trails
-- Online payments through Paystack and Stripe
-
-**Stack:** TypeScript · Prisma · PostgreSQL · React
-
----
-
-## Selected Work
-
-| Project | What it is | Stack |
-|---|---|---|
-| **UrbanDrop** | Backend for a delivery platform: authentication and access control, payment integrity, push and email notifications, campaign tools, CI/CD security scanning | Node.js · TypeScript · PostgreSQL |
-| **Pharmaceutical ERP** | Procurement, multi-level approvals, vendor quotation management, compliance and notifications | React · .NET |
-| **EnvLock** | Secrets management SaaS with CLI tooling, built as a team final year project | TypeScript · CLI |
-| **[AI Programming Interviewer](https://ai-interviewer.vercel.app)** | Generates tailored interview questions, runs a live AI interview and gives unbiased feedback | Next.js · Firebase · OpenAI |
-| **[Household Services Platform](https://household-services.vercel.app)** | Booking and management platform with real-time order tracking, worker assignment and payments | React · .NET · PostgreSQL |
-| **AI-Enhanced Pharmacy POS** | Point-of-sale desktop app for pharmacies | Electron · React · .NET |
-| **Electronic Voting System** | Secure online voting with authentication | Next.js · PostgreSQL · Prisma · NextAuth |
-| **Community Safety & Alert System** | Mobile and web app for community safety reports and alerts (group project) | React Native · React · Firebase |
-
----
-
-## GitHub Stats
+<h2 align="center">
+<img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="30px" alt="Code animation"/>
+About Me
+</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=leyroy&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=667eea&icon_color=764ba2&text_color=FFFFFF&ring_color=667eea&fire_color=764ba2&count_private=true&include_all_commits=true" alt="Ley Roy GitHub statistics"/>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<img width="49%" src="https://streak-stats.demolab.com?user=leyroy&theme=radical&hide_border=true&background=0D1117&stroke=667eea&ring=667eea&fire=764ba2&currStreakLabel=764ba2&sideLabels=FFFFFF&sideNums=FFFFFF&dates=AAAAAA" alt="Ley Roy GitHub contribution streak"/>
+### 👨‍💻 Who I Am
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leyroy&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=667eea&text_color=FFFFFF&langs_count=8&hide=html,css,mako,plpgsql,dockerfile" alt="Most used programming languages"/>
+```typescript
+const leyRoy = {
+  name: "Ley Roy",
+  title: "Backend Engineer",
+  company: "UrbanDrop",
+  location: "Kumasi, Ghana",
+
+  education: {
+    degree: "BSc Computer Science",
+    institution: "USTE",
+    status: "Completed",
+    gpa: "3.5/4.0"
+  },
+
+  specialties: [
+    "Backend Engineering",
+    "RESTful API Development",
+    "Database Architecture",
+    "Authentication & Authorization",
+    "Payment Integrations",
+    "System Design"
+  ],
+
+  technologies: [
+    "Node.js",
+    "TypeScript",
+    "NestJS",
+    "PostgreSQL",
+    "Prisma",
+    "React",
+    "Next.js",
+    ".NET",
+    "Python"
+  ],
+
+  currentFocus: [
+    "Scalable Backend Systems",
+    "Application Security",
+    "Educational Technology",
+    "System Architecture"
+  ]
+};
+```
+
+</td>
+<td width="50%" valign="top">
+
+### 🔥 What I'm Working On
+
+**🛒 UrbanDrop**
+
+- Building and maintaining backend services.
+- Database architecture and optimization.
+- Secure payment processing with Stripe.
+- Authentication and access control.
+- Order and merchant management systems.
+
+**🎓 Eduverse Suite**
+
+- Building an integrated educational ecosystem.
+- School management and student information systems.
+- Learning management and digital education.
+- Data-driven educational workflows.
+
+**💊 Pharmaceutical ERP**
+
+- Procurement workflows.
+- Multi-level approval systems.
+- Vendor quotation management.
+- Compliance and audit trails.
+- Notification systems.
+
+**👨‍🏫 Technology Mentorship**
+
+- Teaching React, JavaScript and Node.js.
+- Project guidance and code reviews.
+- Software engineering best practices.
+- Development and deployment guidance.
+
+</td>
+</tr>
+</table>
 
 </div>
 
----
+<br/>
 
-## Journey
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="Animated divider"/>
+
+<br/>
+
+<h2 align="center">
+<img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="30px" alt="Code animation"/>
+Tech Arsenal
+</h2>
+
+<div align="center">
+
+### 🎯 Core Technologies
+
+<img src="https://skillicons.dev/icons?i=nodejs,typescript,express,nestjs,postgres,prisma,python,javascript,react,nextjs,dotnet,cs,firebase,tailwind&theme=dark&perline=7" alt="Core technology stack"/>
+
+<br/><br/>
+
+### 💻 Backend & Databases
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,dotnet,cs,python,postgres,prisma,firebase&theme=dark&perline=9" alt="Backend and database technologies"/>
+
+### 🎨 Frontend & Styling
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,tailwind,html,css&theme=dark&perline=7" alt="Frontend and styling technologies"/>
+
+### 🛠️ Tools & DevOps
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,vercel,vscode&theme=dark&perline=6" alt="Tools and DevOps"/>
+
+</div>
+
+<br/>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="Animated divider"/>
+
+<br/>
+
+<h2 align="center">
+<img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="30px" alt="Code animation"/>
+Featured Projects
+</h2>
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🏠 Household Services Platform</h3>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
+
+<br/><br/>
+
+**Full-stack booking and management platform**
+
+</div>
+
+- ✨ Real-time order tracking
+- ✨ Automated worker assignment
+- ✨ Dynamic profit distribution
+- ✨ Secure payment integration
+- ✨ Comprehensive administration
+- ✨ Analytics and reporting
+
+<div align="center">
+
+<a href="https://household-services.vercel.app">
+<img src="https://img.shields.io/badge/🔗_View_Live_Demo-667eea?style=for-the-badge"/>
+</a>
+
+</div>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">🤖 AI Programming Interviewer</h3>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+
+<br/><br/>
+
+**AI-powered technical assessment platform**
+
+</div>
+
+- 🚀 Automated coding interviews
+- 🚀 Dynamic question generation
+- 🚀 Real-time code evaluation
+- 🚀 Detailed feedback reports
+- 🚀 Skill assessment algorithms
+- 🚀 Performance analytics
+
+<div align="center">
+
+<a href="https://ai-interviewer.vercel.app">
+<img src="https://img.shields.io/badge/🔗_View_Live_Demo-667eea?style=for-the-badge"/>
+</a>
+
+</div>
+
+</td>
+</tr>
+</table>
+
+</div>
+
+<br/>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="Animated divider"/>
+
+<br/>
+
+<!-- GitHub Stats -->
+
+<h2 align="center">
+<img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="30px" alt="Code animation"/>
+GitHub Performance
+</h2>
+
+<div align="center">
+
+<!-- GitHub Statistics -->
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=leyroy&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=667eea&icon_color=764ba2&text_color=FFFFFF&ring_color=667eea&fire_color=764ba2&count_private=true" alt="Ley Roy GitHub statistics"/>
+
+<!-- Contribution Streak -->
+
+<img width="49%" src="https://streak-stats.demolab.com?user=leyroy&theme=radical&hide_border=true&background=0D1117&stroke=667eea&ring=667eea&fire=764ba2&currStreakLabel=764ba2&sideLabels=FFFFFF&sideNums=FFFFFF&dates=AAAAAA" alt="Ley Roy GitHub contribution streak"/>
+
+<br/>
+
+<!-- Top Languages -->
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leyroy&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=667eea&text_color=FFFFFF&langs_count=8&hide=html,css" alt="Most used programming languages"/>
+
+<!-- Contribution Activity -->
+
+<img width="49%" src="https://github-readme-activity-graph.vercel.app/graph?username=leyroy&bg_color=0D1117&color=667eea&line=764ba2&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph"/>
+
+<br/><br/>
+
+<!-- GitHub Trophies -->
+
+<img src="https://github-profile-trophy.vercel.app/?username=leyroy&theme=radical&no-frame=true&no-bg=true&row=1&column=7" width="100%" alt="GitHub trophies"/>
+
+</div>
+
+<br/>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="Animated divider"/>
+
+<br/>
+
+<!-- Professional Journey -->
+
+<h2 align="center">
+<img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="30px" alt="Code animation"/>
+Professional Journey
+</h2>
+
+<div align="center">
 
 ```mermaid
 %%{init: {'theme':'dark'}}%%
 timeline
     title Ley Roy's Engineering Journey
-    2023 : Started building in public on GitHub
-    2024 : Technology mentorship
-         : Pharmaceutical ERP development
-    2025 : Backend Engineer at UrbanDrop
-         : Production system engineering
-    2026 : BSc Computer Science completed
-         : Founded Eduverse Suite
-         : First four schools onboarded
+    2024 : Technology Mentorship
+         : Software Development Projects
+    2025 : Backend Engineering @ UrbanDrop
+         : Pharmaceutical ERP Development
+         : Production System Engineering
+    2026 : BSc Computer Science Completed
+         : Building Eduverse Suite
+         : Backend and System Architecture
 ```
 
-| Role | Where | Period | Focus |
-|---|---|---|---|
-| Founder & Lead Engineer | Eduverse Suite | 2026 – Present | Multi-tenant school platform, billing, RBAC, AI learning tools |
-| Backend Engineer | UrbanDrop | 2025 – Present | APIs, authentication and access control, payments, notifications, security |
-| Frontend Developer | Pharmaceutical ERP | 2024 – Present | Procurement workflows, approvals, vendor management, admin interfaces |
-| Technology Tutor | Independent | 2024 – Present | React, JavaScript, Node.js and Python mentorship |
+</div>
 
----
+<br/>
 
-## Let's Connect
+<div align="center">
 
-I'm open to software engineering roles, especially backend, security and system design, and to collaborating with startups.
+<table>
+<tr>
 
-| | |
-|---|---|
-| **Email** | [atiwensolomon@gmail.com](mailto:atiwensolomon@gmail.com) |
-| **Phone** | +233 554290614 · +233 597840053 |
-| **Location** | Kumasi, Ghana |
-| **LinkedIn** | [linkedin.com/in/leyroy](https://linkedin.com/in/leyroy) |
-| **Portfolio** | [ley-roy.vercel.app](https://ley-roy.vercel.app/) |
+<td width="33%" valign="top" align="center">
 
-<p align="center">
+<img src="https://img.icons8.com/clouds/100/briefcase.png" alt="UrbanDrop"/>
+
+<h3>💼 UrbanDrop</h3>
+
+**Backend Engineer**
+
+2025 – Present
+
+<hr/>
+
+<p align="left">
+🔹 Delivery platform APIs<br/>
+🔹 Payment integrations<br/>
+🔹 Order management<br/>
+🔹 Database architecture<br/>
+🔹 Security implementation<br/>
+🔹 Access control
+</p>
+
+</td>
+
+<td width="33%" valign="top" align="center">
+
+<img src="https://img.icons8.com/clouds/100/hospital.png" alt="Pharmaceutical ERP"/>
+
+<h3>💊 Pharmaceutical ERP</h3>
+
+**Frontend Developer**
+
+2024 – Present
+
+<hr/>
+
+<p align="left">
+🔹 Procurement workflows<br/>
+🔹 Approval systems<br/>
+🔹 Vendor management<br/>
+🔹 Compliance features<br/>
+🔹 Notification systems<br/>
+🔹 Administrative interfaces
+</p>
+
+</td>
+
+<td width="33%" valign="top" align="center">
+
+<img src="https://img.icons8.com/clouds/100/student-center.png" alt="Technology mentorship"/>
+
+<h3>👨‍🏫 Technology Mentorship</h3>
+
+**Technology Tutor**
+
+2024 – Present
+
+<hr/>
+
+<p align="left">
+🔹 React and JavaScript<br/>
+🔹 Developer mentorship<br/>
+🔹 Project guidance<br/>
+🔹 Code reviews<br/>
+🔹 Engineering practices<br/>
+🔹 Career guidance
+</p>
+
+</td>
+
+</tr>
+</table>
+
+</div>
+
+<br/>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="Animated divider"/>
+
+<br/>
+
+<!-- Achievements -->
+
+<h2 align="center">
+<img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="30px" alt="Code animation"/>
+Achievements & Impact
+</h2>
+
+<div align="center">
+
+<table>
+<tr>
+
+<td align="center" width="20%">
+<img src="https://img.icons8.com/clouds/80/rocket.png" alt="Production applications"/>
+<br/><strong>10+</strong>
+<br/>Production Apps
+</td>
+
+<td align="center" width="20%">
+<img src="https://img.icons8.com/clouds/80/group.png" alt="Mentorship"/>
+<br/><strong>50+</strong>
+<br/>Developers Mentored
+</td>
+
+<td align="center" width="20%">
+<img src="https://img.icons8.com/clouds/80/code.png" alt="Experience"/>
+<br/><strong>5+</strong>
+<br/>Years Experience
+</td>
+
+<td align="center" width="20%">
+<img src="https://img.icons8.com/clouds/80/prize.png" alt="Academic achievement"/>
+<br/><strong>3.5</strong>
+<br/>GPA Achievement
+</td>
+
+<td align="center" width="20%">
+<img src="https://img.icons8.com/clouds/80/api.png" alt="API engineering"/>
+<br/><strong>∞</strong>
+<br/>APIs Built
+</td>
+
+</tr>
+</table>
+
+</div>
+
+<br/>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="Animated divider"/>
+
+<br/>
+
+<!-- Contact Section -->
+
+<h2 align="center">
+<img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="30px" alt="Code animation"/>
+Let's Build Something Together
+</h2>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=667EEA&center=true&vCenter=true&repeat=true&width=800&height=60&lines=%F0%9F%92%BC+Open+to+Backend+Engineering+Opportunities;%F0%9F%8C%8D+Available+for+Remote+Collaboration;%F0%9F%9A%80+Let%27s+Build+Scalable+Systems+Together" alt="Contact introduction"/>
+
+<br/><br/>
+
+<table>
+<tr>
+
+<td align="center" width="33%"> <img src="https://img.icons8.com/fluency/96/mail.png" width="80" alt="Email"/> <br/><br/> <strong>Email</strong> <br/> <a href="mailto:atiwensolomon@gmail.com">atiwensolomon@gmail.com</a> </td>
+
+<td align="center" width="33%"> <img src="https://img.icons8.com/fluency/96/phone.png" width="80" alt="Phone"/> <br/><br/> <strong>Phone</strong> <br/> +233 554290614 <br/> +233 597840053 </td>
+
+<td align="center" width="33%"> <img src="https://img.icons8.com/fluency/96/marker.png" width="80" alt="Location"/> <br/><br/> <strong>Location</strong> <br/> Kumasi, Ghana 🇬🇭 </td>
+
+</tr>
+</table>
+
+<br/>
+
+### 🌟 Open to Opportunities In
+
+**Backend Engineering • API Architecture • System Design • Full-Stack Development**
+
+<br/>
+
+<!-- Profile Views -->
+
 <img src="https://komarev.com/ghpvc/?username=leyroy&color=667eea&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
-</p>
+
+</div>
+
+<br/>
+
+<!-- Footer -->
 
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=120&section=footer" width="100%" alt="Profile footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=150&section=footer" width="100%" alt="Profile footer"/>
 </p>
+
+<div align="center">
+
+### ⭐ Star my repositories if you find them interesting!
+
+**Building systems. Solving problems. Creating impact.**
+
+</div>
